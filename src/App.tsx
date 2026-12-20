@@ -1587,6 +1587,7 @@ function App() {
                 <span className="text-sm text-muted-foreground">{t.experience.zinkee.location}</span>
               </div>
               <p className="text-primary font-medium mb-1">{t.experience.zinkee.role}</p>
+              <p className="text-sm text-muted-foreground mb-2">{t.experience.zinkee.period}</p>
               <p className="text-muted-foreground whitespace-pre-line mb-5">{t.experience.zinkee.desc}</p>
               <ul className="grid md:grid-cols-2 gap-x-6 gap-y-2">
                 {t.experience.zinkee.highlights.map((item) => (
@@ -1615,6 +1616,7 @@ function App() {
                 <span className="text-sm text-muted-foreground">{t.experience.santifer.location}</span>
               </div>
               <p className="text-primary font-medium mb-1">{t.experience.santifer.role}</p>
+              <p className="text-sm text-muted-foreground mb-2">{t.experience.santifer.period}</p>
               <ul className="text-sm text-muted-foreground space-y-1 mb-6">
                 {t.experience.santifer.highlights.map((h, i) => (
                   <li key={i} className="flex items-start gap-2">
@@ -1662,6 +1664,7 @@ function App() {
                 <span className="text-sm text-muted-foreground">{t.experience.lico.location}</span>
               </div>
               <p className="text-accent font-medium mb-1">{t.experience.lico.role}</p>
+              <p className="text-sm text-muted-foreground mb-2">{t.experience.lico.period}</p>
               <p className="text-muted-foreground">{t.experience.lico.desc}</p>
             </div>
           </AnimatedSection>

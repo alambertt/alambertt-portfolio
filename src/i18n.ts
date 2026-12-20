@@ -287,7 +287,7 @@ export const translations = {
         company: 'Relampo',
         location: 'Florida · Remoto',
         role: 'Cofounder',
-        period: 'Nov 2025 - Presente · SaaS distribuido',
+        period: 'Experiencia anterior · Inicio: nov 2025',
         caseStudyUrl: '#projects',
         caseStudyLabel: 'Ver proyectos',
         highlights: [
@@ -315,7 +315,7 @@ export const translations = {
         company: 'SkillMil',
         location: 'West Palm Beach, Florida · Remoto',
         role: 'Senior Software Developer · Contract',
-        period: 'Nov 2024 - Presente · Workforce / Recruiting Platform',
+        period: 'Experiencia anterior · Inicio: nov 2024',
         desc: 'Desarrollo full-stack para una plataforma de recruiting y workforce. Diseño e implementación de funcionalidades frontend/backend, soluciones AWS y agentes chatbot con IA para mejorar interacción de usuarios y capacidades del producto.',
       },
       everis: {
@@ -757,7 +757,7 @@ export const translations = {
         company: 'Relampo',
         location: 'Florida · Remote',
         role: 'Cofounder',
-        period: 'Nov 2025 - Present · Distributed SaaS',
+        period: 'Past role · Started Nov 2025',
         caseStudyUrl: '#projects',
         caseStudyLabel: 'View projects',
         highlights: [
@@ -785,7 +785,7 @@ export const translations = {
         company: 'SkillMil',
         location: 'West Palm Beach, Florida · Remote',
         role: 'Senior Software Developer · Contract',
-        period: 'Nov 2024 - Present · Workforce / Recruiting Platform',
+        period: 'Past role · Started Nov 2024',
         desc: 'Full-stack development for a workforce and recruiting platform. Design and implementation of frontend/backend functionality, AWS-backed solutions, and AI chatbot agents that improve user interaction and product capability.',
       },
       everis: {
